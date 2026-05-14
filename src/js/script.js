@@ -13,9 +13,14 @@ const contactForm = document.querySelector("#contactForm");
 if (contactForm) {
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
+
     const feedback = contactForm.querySelector(".form-feedback");
     const nome = contactForm.nome.value.trim();
-    if (feedback) feedback.textContent = `Obrigado, ${nome}! Sua mensagem foi enviada com sucesso.`;
+
+    if (feedback) {
+      feedback.textContent = `Obrigado, ${nome}! Sua mensagem foi enviada com sucesso.`;
+    }
+
     contactForm.reset();
   });
 }
